@@ -2,6 +2,10 @@
 
 Automatisch bijgehouden door scripts/update-lists.ts (nieuwste bovenaan). Terugdraaien: git revert van die commit.
 
+## 2026-12-13
+- adult: 1019943 → 1020374 (+431). Bronnen: blocklistproject/Lists: 953197; hagezi/dns-blocklists: 106431; Sinfonietta/hostfiles: 61162; StevenBlack/hosts: 20152. Voorbeelden erbij: 0042055.com, 10dai.net, 365bonks.com, 365wanks.com, 91djjt.com, ...
+- dating: 10549 → 10549 (+0). Bronnen: olbat/ut1-blacklists: 10547.
+
 ## 2026-12-12
 - adult: 1018998 → 1019943 (+945). Bronnen: blocklistproject/Lists: 953197; hagezi/dns-blocklists: 105985; Sinfonietta/hostfiles: 61162; StevenBlack/hosts: 20152. Voorbeelden erbij: 49xxxbluefilm.co.uk, aaliyahgaylord.com, aaxxporn.com, abclimochicago.com, absoluteescorts.com, ...
 - dating: 10549 → 10549 (+0). Bronnen: olbat/ut1-blacklists: 10547.
