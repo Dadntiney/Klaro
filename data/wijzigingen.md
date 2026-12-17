@@ -2,6 +2,10 @@
 
 Automatisch bijgehouden door scripts/update-lists.ts (nieuwste bovenaan). Terugdraaien: git revert van die commit.
 
+## 2026-12-17
+- adult: 1021934 → 1022067 (+133). Bronnen: blocklistproject/Lists: 953197; hagezi/dns-blocklists: 101424; Sinfonietta/hostfiles: 61162; StevenBlack/hosts: 20152. Voorbeelden erbij: 1stpornohub.info, 52w.top, 5510022.vip, 5510077.vip, 6vids.space, ...
+- dating: 10549 → 10549 (+0). Bronnen: olbat/ut1-blacklists: 10547.
+
 ## 2026-12-16
 - adult: 1021602 → 1021934 (+332). Bronnen: blocklistproject/Lists: 953197; hagezi/dns-blocklists: 101913; Sinfonietta/hostfiles: 61162; StevenBlack/hosts: 20152. Voorbeelden erbij: 380print.com, 5510088.vip, 5510099.vip, 59-xxx.online, adanaescorthaber.com, ...
 - dating: 10549 → 10549 (+0). Bronnen: olbat/ut1-blacklists: 10547.
