@@ -2,6 +2,10 @@
 
 Automatisch bijgehouden door scripts/update-lists.ts (nieuwste bovenaan). Terugdraaien: git revert van die commit.
 
+## 2026-12-20
+- adult: 1023398 → 1024951 (+1553). Bronnen: blocklistproject/Lists: 953197; hagezi/dns-blocklists: 102781; Sinfonietta/hostfiles: 61162; StevenBlack/hosts: 20152. Voorbeelden erbij: 05jfdl.cn, 08az8r56.cn, 0gpldti.cn, 0hgbtccy.yachts, 0ukbvp9.cn, ...
+- dating: 10549 → 10549 (+0). Bronnen: olbat/ut1-blacklists: 10547.
+
 ## 2026-12-19
 - adult: 1022111 → 1023398 (+1287). Bronnen: blocklistproject/Lists: 953197; hagezi/dns-blocklists: 101304; Sinfonietta/hostfiles: 61162; StevenBlack/hosts: 20152. Voorbeelden erbij: 06a.xxx, 0n5svsex.lol, 0qdwpofm.lol, 0rscl06c.lol, 0vhptg.cn, ...
 - dating: 10549 → 10549 (+0). Bronnen: olbat/ut1-blacklists: 10547.
