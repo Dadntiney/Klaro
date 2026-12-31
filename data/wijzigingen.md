@@ -2,6 +2,10 @@
 
 Automatisch bijgehouden door scripts/update-lists.ts (nieuwste bovenaan). Terugdraaien: git revert van die commit.
 
+## 2026-12-31
+- adult: 1113276 → 1113276 (+0). Bronnen: blocklistproject/Lists: 953197; hagezi/dns-blocklists: MISLUKT (status 404); Sinfonietta/hostfiles: 61162; StevenBlack/hosts: 20152.
+- dating: 10549 → 10549 (+0). Bronnen: olbat/ut1-blacklists: 10547.
+
 ## 2026-12-30
 - adult: 1112662 → 1113276 (+614). Bronnen: blocklistproject/Lists: 953197; hagezi/dns-blocklists: 309931; Sinfonietta/hostfiles: 61162; StevenBlack/hosts: 20152. Voorbeelden erbij: 096xxx.com, 1999my.com, 1on1masturbation.quest, 1on1videocallfree.click, 31vaktixc40.cyou, ...
 - dating: 10549 → 10549 (+0). Bronnen: olbat/ut1-blacklists: 10547.
